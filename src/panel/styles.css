@@ -1,0 +1,35 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #101216;
+  color: #eef0f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 290px; background: #101216; }
+.app-shell { padding: 18px; display: grid; gap: 14px; }
+.header { display: flex; align-items: center; gap: 12px; padding: 5px 2px 10px; }
+.brand-mark { width: 42px; height: 42px; border-radius: 13px; display: grid; place-items: center; background: linear-gradient(145deg, #8b6cf6, #5744b7); font-weight: 800; font-size: 22px; }
+.eyebrow { color: #9287c8; font-size: 9px; letter-spacing: 1.4px; margin: 0 0 4px; }
+h1 { margin: 0; font-size: 17px; letter-spacing: -.3px; }
+h2 { margin: 0; font-size: 14px; }
+.panel-card { background: #191d24; border: 1px solid #292e39; border-radius: 14px; padding: 14px; }
+.section-heading { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
+.status, .pill { font-size: 10px; border-radius: 999px; padding: 5px 8px; color: #aab0bd; background: #272c36; white-space: nowrap; }
+.status-ok { color: #7ed9ad; background: #173328; }
+.muted { color: #969dab; font-size: 12px; line-height: 1.55; margin: 0; }
+.notice { padding: 10px; border-radius: 9px; background: #302719; color: #e9c58d; font-size: 12px; }
+.notice p { color: #c5b18f; line-height: 1.5; margin: 6px 0 0; }
+.profile-summary { display: grid; gap: 4px; font-size: 13px; }
+.metric-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
+.metric-row div { display: grid; gap: 5px; background: #222731; border-radius: 9px; padding: 10px 8px; }
+.metric-row strong { font-size: 18px; }
+.metric-row span { color: #9da4b1; font-size: 9px; line-height: 1.35; }
+.setting-row { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.setting-row span { display: grid; gap: 5px; }
+.setting-row strong { font-size: 12px; }
+.setting-row small, .small-note { color: #9299a7; font-size: 10px; line-height: 1.45; }
+.setting-row input { accent-color: #8b6cf6; }
+.small-note { margin: 10px 0 0; }
+footer { display: flex; justify-content: space-between; color: #747c89; font-size: 9px; padding: 2px 3px 8px; }
